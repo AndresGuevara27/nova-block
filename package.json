@@ -1,0 +1,12 @@
+{
+  "name": "nova-block",
+  "version": "1.0.0",
+  "description": "Gutenberg block with ACF and native fallback, editable by marketing",
+  "scripts": {
+    "build": "wp-scripts build block/editor.js --output-path=build",
+    "start": "wp-scripts start block/editor.js --output-path=build"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

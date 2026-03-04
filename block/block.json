@@ -1,0 +1,85 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "nova/block",
+    "version": "1.0.0",
+    "title": "Nova Block",
+    "category": "common",
+    "icon": "layout",
+    "description": "Pixel-perfect marketing block editable without code.",
+    "keywords": ["nova", "marketing", "block"],
+    "textdomain": "nova-block",
+    "editorScript": "file:../build/editor.js",
+    "editorStyle": "file:editor.css",
+    "style": "file:../assets/frontend.css",
+    "supports": {
+        "align": ["full"],
+        "html": false
+    },
+    "attributes": {
+        "serviceGroups": {
+            "type": "array",
+            "default": []
+        },
+        "sectorsTitle": {
+            "type": "string",
+            "default": "Sectors We Serve"
+        },
+        "sectors": {
+            "type": "array",
+            "default": []
+        },
+        "sectorsBtnLabel": {
+            "type": "string",
+            "default": "Learn More"
+        },
+        "sectorsBtnUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "insightsTitle": {
+            "type": "string",
+            "default": "Featured Insights"
+        },
+        "insightsSubtitle": {
+            "type": "string",
+            "default": "Explore relevant materials providing insights into our services."
+        },
+        "insightsAllLabel": {
+            "type": "string",
+            "default": "Explore All Resources"
+        },
+        "insightsAllUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "insights": {
+            "type": "array",
+            "default": []
+        },
+        "quoteHeading": {
+            "type": "string",
+            "default": "We bring clarity where others see complexity."
+        },
+        "quoteBody": {
+            "type": "string",
+            "default": ""
+        },
+        "quoteAuthor": {
+            "type": "string",
+            "default": ""
+        },
+        "quoteImage": {
+            "type": "string",
+            "default": ""
+        },
+        "quoteBtnLabel": {
+            "type": "string",
+            "default": "Contact Us"
+        },
+        "quoteBtnUrl": {
+            "type": "string",
+            "default": ""
+        }
+    }
+}
